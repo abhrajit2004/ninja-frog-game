@@ -1,0 +1,16 @@
+# Godot-specific files
+.godot/
+export_presets.cfg
+*.import
+
+# Build artifacts
+bin/
+build/
+export/
+
+# Editor settings (optional, uncomment if you want to exclude them)
+# editor_settings-*.tres
+
+# Temporary files
+*.bak
+*.tmp
