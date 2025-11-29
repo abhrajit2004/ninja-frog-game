@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://cifl5vxofh6cs"]
+
+[ext_resource type="Texture2D" uid="uid://beovt06rgdx8q" path="res://End (Idle).png" id="1_nv66a"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7mycd"]
+size = Vector2(82, 72)
+
+[node name="Finish" type="Area2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(9.536743e-07, 9.536743e-07)
+scale = Vector2(1.7656251, 1.6249999)
+texture = ExtResource("1_nv66a")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 16)
+shape = SubResource("RectangleShape2D_7mycd")

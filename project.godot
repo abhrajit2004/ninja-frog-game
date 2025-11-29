@@ -11,9 +11,13 @@ config_version=5
 [application]
 
 config/name="2d platformer game"
-run/main_scene="uid://b2xtlqgtm33kp"
+run/main_scene="uid://c46olo3834mug"
 config/features=PackedStringArray("4.5", "Mobile")
 config/icon="res://icon.svg"
+
+[display]
+
+window/stretch/mode="canvas_items"
 
 [input]
 
@@ -44,3 +48,4 @@ jump={
 [rendering]
 
 renderer/rendering_method="mobile"
+environment/defaults/default_clear_color=Color(0.00093636644, 0.00093636644, 0.00093636644, 1)
